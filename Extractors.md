@@ -1,5 +1,3 @@
-# Extractors
-
 Extractors are utilities that facilitates extracting certain specific pieces of data from a web page such as links, images [...] quickly. They can be found in `zineb.extactors`.
 
 Some extractors can be used in various manners. First, with a context processor:
