@@ -1,5 +1,3 @@
-# Utilities
-
 ## Link reconciliation
 
 Most of times, when you retrieve links from a page, they are returned as relative paths. The ``urljoin`` method reconciles the url of the visited page with that path.
