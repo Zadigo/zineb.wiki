@@ -1,5 +1,3 @@
-# Pipelines
-
 Pipelines are a great way to send chained requests to the internet or treat a set of responses by processing them afterwards through a set of functions of your choice.
 
 Some Pipeplines are also perfect for donwloading images.
